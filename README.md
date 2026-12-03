@@ -7,7 +7,7 @@ Use this skill when you want Hermes to decide whether a task needs more than one
 Paste this prompt into the Hermes profile where you want to use the skill:
 
 ```text
-Install agent-team-patterns from https://github.com/saltyspirit/orchestration for my current Hermes profile only. Follow the README. Keep the helper scripts in the checkout and install the full skill directory, including its references. If a checkout or skill already exists, compare it first. Ask before replacing local changes.
+Install agent-team-patterns from https://github.com/saltyspirit/orchestration-sha256 for my current Hermes profile only. Follow the README. Keep the helper scripts in the checkout and install the full skill directory, including its references. If a checkout or skill already exists, compare it first. Ask before replacing local changes.
 
 Inspect the scripts, check the dependencies, and run the offline smoke test. Verify that this profile can find the skill. Tell me what passed and what I still need for live routing. Do not start a paid run or ask me to paste an API key into chat.
 
@@ -20,7 +20,7 @@ Use a Linux account with [Hermes Agent](https://hermes-agent.nousresearch.com/do
 
 ```bash
 mkdir -p "$HOME/projects"
-git clone https://github.com/saltyspirit/orchestration.git "$HOME/projects/orchestration"
+git clone https://github.com/saltyspirit/orchestration-sha256.git "$HOME/projects/orchestration"
 cd "$HOME/projects/orchestration"
 export ORCHESTRATION_HOME="$PWD"
 bash smoke-test.sh
