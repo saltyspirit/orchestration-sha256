@@ -17,6 +17,14 @@ Keep simple or tightly coupled work in one thread. Use the guide below to choose
 | Council of models | A judgment call has no decisive test. | Load [local routing](references/local-routing.md) before choosing models. Collect independent proposals, remove author identifiers, shuffle the proposals and have fresh judges apply the same rubric. Compare reasons as well as votes; leave unresolved trade-offs to the decision owner. |
 | Specialist reviewers | One result carries distinct risks. | Assign each fresh reviewer a risk, such as accessibility or data exposure. Ask for the location, consequence and evidence of each finding. Verify findings before editing; recheck affected findings after fixes. |
 
+## Keep the run open across skills
+
+Once the user starts a run, they do not have to invoke this skill again. Another skill, such as `/grill-with-docs`, controls its own step. It does not end the run or replace its lead, pattern, board or worker assignments.
+
+Before the interview or other step, save the run ID, pattern, board (or `none`), outstanding assignments, pending approvals and next action in the private run record. On return, read that record and check current worker status. Record the user's decisions on the same run. Resume only approved work; an interview answer does not authorize implementation. If the user changes scope, record the change before assigning work. Ask which run to use only if the scope is ambiguous.
+
+An idle team or a finished interview does not close the run. Honor an explicit stop or cancellation. Otherwise, when workers and lead checks are done, ask the user to say `write the result`. A request to be reminded of that command does not execute it.
+
 ## Before dispatch
 
 Use `delegate_task` for session work and the existing Kanban workflow for durable work. For a status question, read the current task, its latest attempt and its dependencies without restarting it. For an explicit resume request, check for an active worker first. If none owns the work, record what changed on the existing task, resume only the unfinished assignment and verify that the worker accepted it. A repeated request does not authorize a second builder. If considering JEV, load [local routing](references/local-routing.md) before sending any context. Set limits proportionate to the task: workers, concurrency, attempts or review rounds, and elapsed time. Cap spend where measurable; otherwise cap calls and state that cost is uncertain.
